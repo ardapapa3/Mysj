@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Brawl Overlay Demo</string>
+    <string name="accessibility_description">Demo tap initiated from the floating control.</string>
+</resources>
